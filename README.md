@@ -30,8 +30,10 @@ Creation is my passion, and I am obsessed with process. I love a well-oiled mach
 
 #### ⚡ More about me:
 
-When I'm not coding I do:
+When I'm not coding, my hobbies include:
 -  Digital art 🎨
+-  Learning new languages
+    - Currently studying 日本語
 -  Skateboarding 🛹
 -  Reading high-fantasy 📚 🤓
 -  Weightlifting 💪 🏋️
