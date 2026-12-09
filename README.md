@@ -33,7 +33,7 @@ Creation is my passion, and I am obsessed with process. I love a well-oiled mach
 When I'm not coding, my hobbies include:
 -  Digital art 🎨
 -  Learning new languages
-    - Currently studying 日本語
+    - Currently studying 日本語 and Norsk (Bokmål)
 -  Skateboarding 🛹
 -  Reading high-fantasy 📚 🤓
 -  Weightlifting 💪 🏋️
